@@ -1,0 +1,29 @@
+[project]
+name = "coffee-sales-analysis"
+version = "1.0.0"
+description = "Structured data analysis project for coffee shop sales (5-stage framework)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+
+    "matplotlib>=3.7",
+    "seaborn>=0.13",
+    "jupyter>=1.1.1",
+    "polars>=1.36.1",
+    "pyarrow>=21.0.0",
+]
+
+[project.optional-dependencies]
+notebook = [
+    "jupyter>=1.0",
+    "ipykernel>=6.0",
+    "nbformat>=5.0",
+]
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# Notebook project: data/, notebooks/, and outputs/ are not importable packages.
+py-modules = []
